@@ -1,0 +1,13 @@
+# WeChat DevTools private and local configuration
+project.private.config.json
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
